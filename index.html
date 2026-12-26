@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimKit privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1c1f24; background: #fff; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .muted { color: #5f6670; }
+  .box { background: #eef4fb; border-left: 4px solid #1a4a85; padding: 12px 16px; border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #dde1e6; }
+  th { font-weight: 600; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1b1d21; color: #eceef1; }
+    .muted { color: #a5acb5; }
+    .box { background: #1f2a38; border-color: #3d7bd0; }
+    th, td { border-color: #3a3f46; }
+  }
+</style>
+</head>
+<body>
+<h1>ClaimKit privacy policy</h1>
+<p class="muted">Last updated: 26 December 2026</p>
+
+<p class="box"><strong>In short:</strong> ClaimKit works entirely inside your browser. Your orders, claims and settings are stored on your device and are never sent to us or to anyone else. We have no server and collect no analytics.</p>
+
+<h2>What ClaimKit is</h2>
+<p>ClaimKit is a Chrome extension that reads your own order history on Flipkart, Amazon.in, Swiggy and Zomato and turns the orders you choose into an expense claim: a GST-aware CSV file and a claim PDF. ClaimKit is not affiliated with, endorsed by or sponsored by any of these sites.</p>
+
+<h2>What ClaimKit reads, and when</h2>
+<ul>
+  <li><strong>Your orders pages on the four sites above, and nothing else.</strong> ClaimKit has no access to any other website.</li>
+  <li><strong>When an orders page loads,</strong> ClaimKit reads the orders on it to count how many are not saved yet. That count is shown on the ClaimKit icon and in a small card on the page. Nothing from this check is stored. You can turn it off in Settings → Automatic.</li>
+  <li><strong>When you click Scan,</strong> ClaimKit reads the orders on the page (and, if you ask, loads older orders). The results open in a Review screen. Nothing is saved until you click Save.</li>
+  <li><strong>When you make a claim,</strong> ClaimKit may download invoice PDFs for those orders from the same site, using your existing sign-in, and adds them to the claim PDF.</li>
+</ul>
+<p>ClaimKit never reads passwords, payment card details or messages, and never places orders or changes anything on these sites.</p>
+
+<h2>What is stored, and where</h2>
+<table>
+  <tr><th>Data</th><th>Where it is kept</th></tr>
+  <tr><td>Orders you saved: date, order ID, merchant, items, amounts, GST details, seller GSTIN, invoice link, the category and Claim/Personal choice you gave it</td><td>Your browser's local database (IndexedDB), on this device</td></tr>
+  <tr><td>Claims you made: claim number, the bills in it, its status, and the name, employee ID and purpose you typed</td><td>Your browser's local database, on this device</td></tr>
+  <tr><td>Settings: your state, categories, policy limits and learned sorting choices</td><td>Chrome's extension storage, on this device</td></tr>
+</table>
+<p>ClaimKit does not sync this data through your Google account. Files you export (CSV, PDF or a backup file) are saved where you choose, and you decide who gets them.</p>
+
+<h2>What is shared</h2>
+<p>Nothing. ClaimKit has no server, no accounts, no analytics, no advertising and no third-party services or trackers. The only network requests ClaimKit makes itself are invoice downloads from the four order sites listed above. ("Load older orders" clicks the site's own button, so that request comes from the site.) We never see your data, and we do not sell or transfer it.</p>
+
+<h2>Permissions, and why</h2>
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Access to flipkart.com, amazon.in, swiggy.com and zomato.com</td><td>Reading your orders pages and downloading their invoices</td></tr>
+  <tr><td>scripting</td><td>Running ClaimKit's reader on those orders pages</td></tr>
+  <tr><td>storage</td><td>Saving your settings on this device</td></tr>
+  <tr><td>sidePanel</td><td>Showing ClaimKit beside the page when you open it</td></tr>
+  <tr><td>alarms and notifications</td><td>The optional weekly check-in reminder</td></tr>
+</table>
+
+<h2>Deleting your data</h2>
+<p>Open the ClaimKit dashboard → Settings → <strong>Delete everything</strong>, or remove the extension from Chrome. Either way the data is erased from your device. Because we never receive your data, there is nothing for us to delete on our side.</p>
+
+<h2>Children</h2>
+<p>ClaimKit is meant for working adults filing expense claims and is not directed at children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new date. A change that sends any data off your device would be announced in the extension before it takes effect, and would be off until you turn it on.</p>
+
+<h2>Contact</h2>
+<p>Questions or problems: <a href="https://github.com/krish57-bit/claimkit-privacy/issues">open an issue on GitHub</a>.</p>
+</body>
+</html>
